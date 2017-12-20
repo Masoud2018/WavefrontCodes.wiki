@@ -1,0 +1,3 @@
+Welcome to the WavefrontCodes wiki!
+
+This code was used as the primary phase retrieval algorithm to recover the wave fields measured at beamline BL2 in summer 2015. The step of the iterative algorithm has been described in Masoud's thesis. Any change in the geometry and wavelength may require reforming the algorithm to satisfy the propagation and Shannon sampling criteria. In this code, the support was positioned upstream of the focusing optics. A replacement of the support downstream of the focusing optics may potentially need to count for the strong phase curvature as described in Eq .4.7 in Masoud's thesis.       
